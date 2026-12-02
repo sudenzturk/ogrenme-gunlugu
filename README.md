@@ -4,3 +4,4 @@ Bu günlükte Bilgisayar Mühendisliğine Giriş dersinde öğrendiğim konular�
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 02.12.2026 | Onluk sayıyı ikilik sayıya çevirme | [sayi-sistemleri/ikilik.md](sayi-sistemleri/ikilik.md) |
